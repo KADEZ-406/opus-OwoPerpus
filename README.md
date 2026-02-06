@@ -21,8 +21,3 @@ npm start
 - TypeScript
 - React Native Paper
 - AsyncStorage
-
-## Developer
-Muhammad Rezky Setiansyah  
-XI RPL 1 - SMK Taruna Bhakti Depok  
-2026
